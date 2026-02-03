@@ -12,7 +12,7 @@ KPI hesaplamaları (Total Sales, Total Profit, Profit Percentage, Total Orders)
 
 Yıl, ülke ve müşteri bazlı dinamik analizler
 
-Harita, grafik ve filtre (slicer) kullanımı
+Harita ve grafik  kullanımı
 
 📈 Dashboard İçeriği
 
